@@ -11,9 +11,9 @@ Após cadastrado, o usuário já tem acesso aos “pedidos de empréstimo” de 
 
 ## Entidades
 * Usuário
-* Itens
-* Empréstimo 
-* Pedidos de empréstimo
+* Lista de itens
+* Empréstimo
+* Pedidos de empréstimo e dicas
 
 ## Casos de uso
 * Pedido de empréstimo ou dicas (4 casos de uso - CRUD - Create, Read, Delete e Update)
