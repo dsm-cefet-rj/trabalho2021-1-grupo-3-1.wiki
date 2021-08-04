@@ -1,6 +1,6 @@
 # Validação de requisitos
 ## Funcionalidades principais (por ordem de importância)
-> **1. Cadastrar um pedido:** O usuário cadastra um pedido de empréstimo de itens ( alicate, farinha, bicicleta...) ou dicas de de prestadores de serviços localizados na região (encanador, pedreiro...)
+> **1. Cadastrar um pedido:** O usuário cadastra um pedido de empréstimo de itens ( alicate, farinha, bicicleta...) ou dicas de prestadores de serviços localizados na região (encanador, pedreiro...)
 
 > **2. Responder a um pedido:** O usuário tem acesso à lista de pedidos dos usuários na sua região (raio de busca é definido pelo usuário) e pode atender à um pedido, podendo entrar em contato com o usuário que fez o pedido através da plataforma e gerar um empréstimo.
 
