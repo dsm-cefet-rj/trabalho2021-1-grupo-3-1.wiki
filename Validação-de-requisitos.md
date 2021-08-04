@@ -6,7 +6,7 @@
 
 > **3. Emprestar ou tomar item emprestado:** O usuário envia ou recebe um pedido de empréstimo, ao aceitar, cria-se um empréstimo, com instruções como data de retirada e data prevista de devolução. Os usuários podem manter contato através da plataforma e o usuário credor deve informar se o item emprestado foi devolvido dentro do prazo e nas condições em que foi cedido. Existe a possibilidade da implementação de um sistema de feedback e reputação, onde os usuários envolvidos em cada empréstimo podem deixar um comentário sobre como foi a experiência. Estes feedbacks ficariam atrelados aos usuários e poderiam ser consultados por outros usuários como referência.
 
-> **4. Cadastrar itens disponíveis:** O usuário pode cadastrar, previamente, coisas que estariam disponíveis para empréstimo ou serviços prestados por ele, ou terceiros, na região.
+> **4. Cadastrar itens disponíveis:** O usuário pode cadastrar, previamente, coisas que estariam disponíveis para empréstimo ou serviços prestados por ele.
 
 > **5. Relatório de histórico de ações:** O usuário tem acesso a todo seu histórico de ações na plataforma, organizados por data e tipo de ação (empréstimo, pedido...). Nesta janela seria possível consultar os empréstimos e pedidos ativos no momento.
 
